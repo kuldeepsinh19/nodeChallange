@@ -29,3 +29,15 @@ project to try the login and password reset.
 
 `my-project/bin/villageData/` holds the water-level helpers (`addVillageValue.js`,
 `getVillageValue.js`, `villageRoute.js`); their `/village` route is commented out in `app.js`.
+
+## Known issues
+
+This is a learning prototype, kept for history. Don't deploy it as is:
+
+- `POST /login` does not check the password with Firebase Auth; it writes the email **and the
+  plain-text password** to the Realtime Database.
+- The `/home` route it redirects to is commented out, so a login ends on a 404.
+- `my-project/package.json` still lists unused generator leftovers (`jade`, `firebase-admin`).
+
+The finished version, with these fixed, is
+[flood-alert-pe-vgec](https://github.com/kuldeepsinh19/flood-alert-pe-vgec).
