@@ -17,3 +17,15 @@ node app.js                 # http://localhost:3000
 
 The Firebase project settings are in `my-project/app.js`; point them at your own Firebase
 project to try the login and password reset.
+
+## Routes
+
+| Method | Path | What it does |
+|---|---|---|
+| GET | `/` | Login page |
+| POST | `/login` | Saves the submitted email to the Realtime Database and redirects to `/home` |
+| GET | `/forgot-password` | Password-reset form |
+| POST | `/forgot-password` | Sends a Firebase password-reset email |
+
+`my-project/bin/villageData/` holds the water-level helpers (`addVillageValue.js`,
+`getVillageValue.js`, `villageRoute.js`); their `/village` route is commented out in `app.js`.
