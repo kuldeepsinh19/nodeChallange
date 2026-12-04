@@ -23,7 +23,7 @@ project to try the login and password reset.
 | Method | Path | What it does |
 |---|---|---|
 | GET | `/` | Login page |
-| POST | `/login` | Saves the submitted email to the Realtime Database and redirects to `/home` |
+| POST | `/login` | Saves the submitted email and password to the Realtime Database (no Firebase Auth check) and redirects to `/home` |
 | GET | `/forgot-password` | Password-reset form |
 | POST | `/forgot-password` | Sends a Firebase password-reset email |
 
